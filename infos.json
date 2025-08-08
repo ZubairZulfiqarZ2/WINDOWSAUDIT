@@ -1,0 +1,11 @@
+{
+  "displayName": "Windows Audit Registry",
+  "author": ["Zubair Zulfiqar"],
+  "contributor": [],
+  "supportedAgent": ["Windows"],
+  "version": "1.0",
+  "licence": "GPLv2",
+  "description": {
+    "en": "Retrieve Windows registry audit information"
+  }
+}
